@@ -1,3 +1,4 @@
+[🇧🇷 Leia em Português](README.pt-BR.md)
 # # Hi, I'm Thiago Boing.
 
 **Data Science** student transitioning into tech focusing on **cloud security (AWS)**, **data governance**, and hands-on implementation. I bring a background in **Graphic Design** and **financial governance**, which helps me build clear documentation, readable pipelines, and risk-aligned solutions.
