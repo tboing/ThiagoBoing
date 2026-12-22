@@ -1,3 +1,4 @@
+[🇺🇸 Read in English](README.md)
  Olá, eu sou Thiago Boing!
 
 Estudante de **Ciência de Dados** em transição de carreira com foco em **segurança em nuvem (AWS)**, **governança de dados** e implementação prática. Trago uma base anterior em **Design Gráfico** e **governança financeira**, o que ajuda a estruturar documentação clara, pipelines legíveis e decisões alinhadas a risco.
