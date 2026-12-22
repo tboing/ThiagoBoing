@@ -9,7 +9,7 @@
 - **Governance & Privacy:** applied studies on **LGPD**, **GDPR**, access controls, and risk management.
 
 ## Currently building
-- **GuardAI** — An AI agent focused on **cybersecurity** and **vulnerability analysis**. *(Work in progress: architecture, analysis rules, and technical documentation currently being structured.)*
+- **guardai** *(private repo while finalizing)* — Cybersecurity mentor AI agent running on **Hermes**, specialized purely through **Markdown skills** (no model fine-tuning). Built to guide vulnerability analysis step by step, featuring a practical **SQL Injection** authentication scenario remediated with **parameterized queries**.
 
 ## How I approach my projects
 - I prioritize clean code, clear setup instructions, and strict separation between secrets/sensitive data and configuration.
