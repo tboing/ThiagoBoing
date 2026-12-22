@@ -9,7 +9,7 @@ Estudante de **Ciência de Dados** em transição de carreira com foco em **segu
 - **Governança & Privacidade:** estudos aplicados a **LGPD**, **GDPR**, controles de acesso e gestão de risco.
 
 ## Em desenvolvimento
-- **GuardAI** — Agente de IA focado em **cibersegurança** e **análise de vulnerabilidades**. *(Em construção: arquitetura, regras de análise e documentação técnica sendo estruturadas.)*
+- **guardai** *(repositório privado durante a finalização)* — Agente de IA mentor de cibersegurança rodando no **Hermes**, especializado exclusivamente por meio de **skills em Markdown** (sem treinamento de modelo). Criado para conduzir análises de vulnerabilidade passo a passo, incluindo um caso prático de **SQL Injection** em fluxo de login corrigido com **consultas parametrizadas**.
 
 ## Como avalio meus projetos
 - Priorizo código limpo, instruções de execução e separação entre dados sensíveis/segredos e configuração.
